@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ЛБ 10 ММО\\x64\\Debug\\ЛБ 10 ММО.obj",
+            "outputs": [
+                "ЛБ 10 ММО\\x64\\Debug\\ЛБ 10 ММО.cpp.obj.dt.module.json",
+                "ЛБ 10 ММО\\x64\\Debug\\ЛБ 10 ММО.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
